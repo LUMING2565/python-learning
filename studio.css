@@ -1,0 +1,53 @@
+.lesson-choice{align-self:center;width:100%;padding:18px;border:1px solid #ffffff45;border-radius:14px;background:#20164a77;color:#fff}
+.lesson-choice label{display:block;margin-bottom:7px;font-weight:800}
+.lesson-choice select{width:100%;padding:9px 12px;border:1px solid #c8bafb;border-radius:8px;color:#2d234f;background:#fff;font:inherit}
+.lesson-choice a{display:inline-block;margin-top:9px;font-weight:700;color:#f0e9ff;text-decoration:underline;text-underline-offset:4px}
+.lesson-note{margin-top:18px;padding-block:13px}
+.lesson-note>p{margin:8px 0}
+.demo-block{margin-top:10px;padding:10px 13px;background:#f2effd;border-radius:8px}
+.demo-block pre{white-space:pre-wrap;overflow-wrap:anywhere}
+.demo-block ol{padding-inline-start:25px}
+.code-shell{border:1px solid #303555;border-radius:10px;overflow:hidden;background:#191c2d;color:#edefff}
+.code-top{display:flex;justify-content:space-between;gap:8px;padding:8px 13px;background:#252940;color:#d7d8f1;font-size:.82rem;font-weight:750}
+.code-shell textarea,.cm-s-studio.CodeMirror{border:0;border-radius:0;background:#191c2d;color:#e8e9fa;font: .96rem/1.55 "Cascadia Code",Consolas,"Microsoft YaHei",monospace;height:270px}
+.code-shell textarea::placeholder{color:#b4b6cf}
+.cm-s-studio .CodeMirror-gutters{background:#1f2237;border-right:1px solid #353a55}
+.cm-s-studio .CodeMirror-linenumber{color:#a1a7c7;padding-inline:7px}
+.cm-s-studio .CodeMirror-cursor{border-left:2px solid #f4eaff}
+.cm-s-studio .CodeMirror-selected{background:#514581}
+.cm-s-studio .CodeMirror-activeline-background{background:#ffffff0a}
+.cm-s-studio .CodeMirror-lines{padding-block:9px}
+.cm-s-studio .cm-keyword{color:#ceadff}
+.cm-s-studio .cm-number,.cm-s-studio .cm-atom{color:#f8c996}
+.cm-s-studio .cm-string,.cm-s-studio .cm-string-2{color:#b2e5b6}
+.cm-s-studio .cm-comment{color:#a5acc7;font-style:italic}
+.cm-s-studio .cm-builtin,.cm-s-studio .cm-def,.cm-s-studio .cm-property{color:#97ceff}
+.cm-s-studio .cm-operator{color:#f0b4e6}
+.cm-s-studio .cm-error{color:#ffacb1}
+.editor-toolbar,.file-actions{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin:4px 0}
+.control{display:inline-flex;align-items:center;padding:7px 11px;min-height:38px;border:1px solid #d9daf0;background:#fff;color:#3d3471;border-radius:8px;font-size:.88rem;font-weight:800}
+.control:hover{background:#f1edff}
+button:disabled{opacity:.58;cursor:default}
+.run-action{min-width:94px;min-height:38px}
+.files-action{margin-left:auto}
+.stdin-panel{font-size:.88rem;color:var(--muted);padding-block:2px}
+.stdin-panel label{display:block;margin:5px 0}
+.output-panel{border:1px solid #dfe0ee;border-radius:10px;background:#f6f7fc;margin:3px 0 7px;overflow:hidden}
+.output-panel>summary{padding:8px 11px;background:#eeeff8}
+.output-panel>summary>span:last-child{float:right;font-size:.82rem;color:#51587b}
+.output-panel[data-state=error]>summary>span:last-child{color:#9d2847}
+.output-panel[data-state=done]>summary>span:last-child{color:#21634a}
+#python-output{white-space:pre-wrap;overflow-wrap:anywhere;max-height:240px;overflow:auto;padding:10px 12px;margin:0;min-height:58px;font:.87rem/1.55 "Cascadia Code",Consolas,"Microsoft YaHei",monospace}
+#python-graphs:not(:empty){display:grid;gap:8px;padding:8px}
+#python-graphs img{max-width:100%;height:auto;border:1px solid #e6e7f1;background:#fff}
+#file-dialog{width:min(590px,calc(100% - 28px));color:var(--ink);border:1px solid #e1e1ee;border-radius:14px;padding:21px;font:inherit}
+#file-dialog::backdrop{background:#201b42a8}
+#file-dialog p{margin:10px 0;color:var(--muted)}
+#file-status{min-height:1.4em}
+.vs-code-tools{margin-top:15px;border-top:1px solid var(--line);padding-top:11px}
+.vs-code-tools label{display:block;font-weight:750}
+.vs-code-row{display:flex;gap:7px;margin-top:7px;flex-wrap:wrap}
+.vs-code-row input{flex:1;min-width:180px;border:1px solid var(--line);border-radius:8px;padding:7px;font:inherit}
+.vs-code-tools p{font-size:.89rem}
+.course-list a:hover{text-decoration:underline}
+@media(max-width:610px){.lesson-choice{padding:12px}.files-action{margin-left:0}.code-shell textarea,.cm-s-studio.CodeMirror{height:218px}}
